@@ -1,19 +1,19 @@
 # Greetings Era 🤚   
 
-## Oh Hi I´m Gilberto!👋
-My name is Gilberto Galileo a student of the Universidad de Guadalajara in Bachelor´s Degree in Computer Engineering 💎✨  
+## Oh Hi I´m Gilo!👋
+My name is Gilberto Galileo a Jr Test Engineer transitioning to a Backend Engineer 💎✨  
   
 
 
 ### About me Era ⌨️  
 
-- 🖥️ I´m currently on my last semester of the University    
+- 🖥️ I´m currently working as a Jr. Test Engineer 
   
 
-- 🌱 Improving my programing skills. At the moment focusing on Javascript and React 
+- 🌱 Improving my skills focusing on Python and SQL.
   
 
-- ❓ Currently working on projects of my own
+- ❓ Currently working and building projects of my own
   
 
 - ⚡ Fun fact: Trying to say yes instead of no   
