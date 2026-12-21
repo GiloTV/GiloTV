@@ -1,5 +1,3 @@
-# Greetings Era 🤚   
-
 ## Oh Hi I´m Gilo!👋
 My name is Gilberto Galileo a Jr Test Engineer transitioning to a Backend Engineer 💎✨  
   
